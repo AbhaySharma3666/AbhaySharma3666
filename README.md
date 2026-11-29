@@ -131,14 +131,14 @@ I enjoy solving practical problems, designing maintainable applications, and lea
 <td>
 
 **Foodies — Food Ordering System**
+<br>
+[User Panel](https://github.com/AbhaySharma3666/foodies_panel) · [Admin Panel](https://github.com/AbhaySharma3666/foodies_adminpanel) · [Backend API](https://github.com/AbhaySharma3666/Food_Order_API)
 
 </td>
 <td>Full-stack food ordering project with customer-facing features, an admin panel, and a backend API.</td>
 <td>React.js, Java, Spring Boot, REST APIs</td>
 </tr>
 </table>
-
-**Foodies repositories:** [User Panel](https://github.com/AbhaySharma3666/foodies_panel) · [Admin Panel](https://github.com/AbhaySharma3666/foodies_adminpanel) · [Backend API](https://github.com/AbhaySharma3666/Food_Order_API)
 
 ### 📊 Data Analytics & Business Intelligence
 
